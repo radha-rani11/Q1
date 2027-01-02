@@ -191,8 +191,8 @@ int main()
     return 0;
 }
 ```
-![fcfsOutput](fcfs.png)
-![SjfOutput](sjf.png)
-![Prisched.Output](ps.png)
-![RROutput](rr.png)
-![Output](exitt.png)
+![fcfsOutput](images/fcfs.png)
+![SjfOutput](images/sjf.png)
+![Priority.Output](images/ps.png)
+![RROutput](images/rr.png)
+![Output](images/exitt.png)
